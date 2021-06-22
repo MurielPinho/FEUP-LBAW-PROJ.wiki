@@ -1,3 +1,5 @@
+# Digital Prime - Online Shop
+
 This project’s goal was to develop an online shop for tech products using Frameworks such as Laravel and Bootstrap. The development journey is all document on the Wiki, from the initial concept and Wireflow to the Final working product. The project was divided into components and artefacts representing the different stages of development and they served as checkpoints during the development process, each component has a separate wiki page with information on each artefact.
 
 * [ER: Requirements Specification Component](https://github.com/MurielPinho/FEUP-LBAW-PROJ/wiki/1-ER)

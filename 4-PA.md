@@ -129,37 +129,6 @@ The most important user stories implemented, in order of implementation, are the
 
 ---
 
-## **A10: Presentation**
-
-
-### **1. Product presentation**
-
-Our project consists of an online shop where authenticated users can buy electronics like computers. In our website, there's the possibility to see parts of it as an unauthenticated user. Although, the experience is better to authenticated users, so they can register, login, edit details about them like address and credit card information and logout. 
-Once the user is logged in, he can see the products and its characteristics, ask questions about them, review them and add them to their shopping cart or remove them from there. 
-As an administrator, there's the possibility to answer questions made by users about the products, add, eliminate or edit products, eliminate users or make them administrator (they can also make an administrator a user). Most of that can be done in the backoffice menu.
-
-
-> URL to the product: http://lbaw2173.lbaw-prod.fe.up.pt
-
-### **2. Video presentation**
-
-[Screenshot](https://prnt.sc/153bq0r)
-
-https://drive.google.com/file/d/1grsaPB2vCC5wxtcIScvSIZPJ-Few8CSQ/view?usp=sharing
-
-### **4. Overall Group Self-Evaluation**
-
-All group members have worked in all the components.
-
-The individual contribution of each member to the LBAW project, and considering all artefacts, is expressed in the following list:
-
-- Diogo Filipe, B
-- Emanuel Trigo, B
-- Iohan Sardinha, B
-- Muriel Pinho, B
-
----
-
 ## **Revision history**
 
 Changes made to the first submission:

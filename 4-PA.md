@@ -64,18 +64,18 @@ For Validation we used 3 different techniques :
  - Server side php validate
 
 ### **5. Check Accessibility and Usability**
-[Accessibility ](https://git.fe.up.pt/lbaw/lbaw2021/lbaw2173/-/blob/final/docs/acessibilidade.pdf)
+[Accessibility ](https://github.com/MurielPinho/FEUP-LBAW-PROJ/blob/master/docs/acessibilidade.pdf)
 
-[Usability mobile](https://git.fe.up.pt/lbaw/lbaw2021/lbaw2173/-/blob/final/docs/usabilidade_mobile.pdf)
+[Usability mobile](https://github.com/MurielPinho/FEUP-LBAW-PROJ/blob/master/docs/usabilidade_mobile.pdf)
 
-[Usability Web](https://git.fe.up.pt/lbaw/lbaw2021/lbaw2173/-/blob/final/docs/usabilidade_pc.pdf)
+[Usability Web](https://github.com/MurielPinho/FEUP-LBAW-PROJ/blob/master/docs/usabilidade_pc.pdf)
 
 
 
 ### **6. HTML & CSS Validation**
-[Validation Main Page](https://git.fe.up.pt/lbaw/lbaw2021/lbaw2173/-/blob/final/docs/validation_main.pdf)
+[Validation Main Page](https://github.com/MurielPinho/FEUP-LBAW-PROJ/blob/master/docs/validation_main.pdf)
 
-[Validation Product Page](https://git.fe.up.pt/lbaw/lbaw2021/lbaw2173/-/blob/final/docs/validation_product.pdf)
+[Validation Product Page](https://github.com/MurielPinho/FEUP-LBAW-PROJ/blob/master/docs/validation_product.pdf)
 
 
 

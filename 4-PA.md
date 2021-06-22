@@ -129,6 +129,23 @@ The most important user stories implemented, in order of implementation, are the
 
 ---
 
+## **A10: Presentation**
+
+
+### **1. Product presentation**
+
+Our project consists of an online shop where authenticated users can buy electronics like computers. In our website, there's the possibility to see parts of it as an unauthenticated user. Although, the experience is better to authenticated users, so they can register, login, edit details about them like address and credit card information and logout. 
+Once the user is logged in, he can see the products and its characteristics, ask questions about them, review them and add them to their shopping cart or remove them from there. 
+As an administrator, there's the possibility to answer questions made by users about the products, add, eliminate or edit products, eliminate users or make them administrator (they can also make an administrator a user). Most of that can be done in the backoffice menu.
+
+
+### **2. Video presentation**
+We made a video demo which shows how the user and admin experience in the final version of the project.  
+[Link to Download](https://github.com/MurielPinho/FEUP-LBAW-PROJ/blob/master/docs/videoPresentation.mov)
+
+
+---
+
 ## **Revision history**
 
 Changes made to the first submission:

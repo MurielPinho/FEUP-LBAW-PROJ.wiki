@@ -1,25 +1,19 @@
-# Online Shop: Digital Prime
+# Digital Prime - Online Shop
 
-Digital Prime has its focus on our client experience aiming to provide to our costumers the best prices in a fast, reliable and elegant platform.
+This project’s goal was to develop an online shop for tech products using Frameworks such as Laravel and Bootstrap. The development journey is all document on the Wiki, from the initial concept and Wireflow to the Final working product. The project was divided into components and artefacts representing the different stages of development and they served as checkpoints during the development process, each component has a separate wiki page with information on each artefact.
 
-## Project Components
-
-* [ER: Requirements Specification](/1-ER)
-* [EBD: Database Specification](/2-EBD)
-* [EAP: Architecture Specification and Prototype](/3-EAP)
-* [PA: Product and Presentation](/4-PA)
-
-## Artefacts Checklist
-
-* The artefacts checklist is available at: [Link](https://docs.google.com/spreadsheets/d/1heAiuqbsEhiEIjUsZXWTv7RG0gZeXR_-R-GbX6HJ6m8/edit?usp=sharing)
-
-## Team
-
-* Diogo Filipe, up201806280@fe.up.pt
-* Emanuel Trigo, up201605389@fe.up.pt
-* Iohan Sardinha, up201801011@fe.up.pt
-* Muriel Pinho, up201700132@g.uporto.pt
-
----
-
-GROUP2173, 12/02/2021
+* [ER: Requirements Specification Component](https://github.com/MurielPinho/FEUP-LBAW-PROJ/wiki/1-ER)
+	* [A1: Initial Concept](https://github.com/MurielPinho/FEUP-LBAW-PROJ/wiki/1-ER#a1-digitalprime)
+	* [A2: Actors and User stories](https://github.com/MurielPinho/FEUP-LBAW-PROJ/wiki/1-ER#a2-actors-and-user-stories)
+	* [A3: User Interface Prototype](https://github.com/MurielPinho/FEUP-LBAW-PROJ/wiki/1-ER#a3-user-interface-prototype)
+* [EBD: Database Specification Component](https://github.com/MurielPinho/FEUP-LBAW-PROJ/wiki/2-EBD)
+	* [A4: Conceptual Data Model](https://github.com/MurielPinho/FEUP-LBAW-PROJ/wiki/2-EBD#a4-conceptual-data-model)
+	* [A5: Relational Schema, validation and schema refinement](https://github.com/MurielPinho/FEUP-LBAW-PROJ/wiki/2-EBD#a4-conceptual-data-model)
+	* [A6: Indexes, triggers, user functions, transactions and population](https://github.com/MurielPinho/FEUP-LBAW-PROJ/wiki/2-EBD#a6-indexes-triggers-user-functions-transactions-and-population)
+* [EAP: Architecture Specification and Prototype](https://github.com/MurielPinho/FEUP-LBAW-PROJ/wiki/3-EAP)
+	* [A7: Web Resources Documentation](https://github.com/MurielPinho/FEUP-LBAW-PROJ/wiki/3-EAP#a7-web-resources-documentation)
+	* [A8: Vertical prototype](https://github.com/MurielPinho/FEUP-LBAW-PROJ/wiki/3-EAP#a8-vertical-prototype)
+* [PA: Product and Presentation](https://github.com/MurielPinho/FEUP-LBAW-PROJ/wiki/4-PA)
+	* [A9: Product](https://github.com/MurielPinho/FEUP-LBAW-PROJ/wiki/4-PA#a9-product)
+	* [A10: Video Demo](https://github.com/MurielPinho/FEUP-LBAW-PROJ/wiki/4-PA#a10-presentation)
+ 

@@ -366,16 +366,6 @@ The web resources that were implemented in the prototype are described in the ne
 |R602: 404 || 
 
 
-### 2. Prototype
-
-The prototype is available at http://lbaw2173-piu.lbaw-prod.fe.up.pt
-
-
-The code is available at https://git.fe.up.pt/lbaw/lbaw2021/lbaw2173
-
-
-
-
 
 
 ### GROUP2173, 06/05/2021

@@ -4,10 +4,10 @@ Digital Prime has its focus on our client experience aiming to provide to our co
 
 ## Project Components
 
-* [ER: Requirements Specification](/er)
-* [EBD: Database Specification](/ebd)
-* [EAP: Architecture Specification and Prototype](/eap)
-* [PA: Product and Presentation](/pa)
+* [ER: Requirements Specification](/1-ER)
+* [EBD: Database Specification](/2-EBD)
+* [EAP: Architecture Specification and Prototype](/3-EAP)
+* [PA: Product and Presentation](/4-PA)
 
 ## Artefacts Checklist
 
